@@ -1,25 +1,31 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
-        if(s.length() != t.length()){
+        int n =s.length();
+        int m =t.length();
+
+        if(n != m){
             return false;
         }
-        HashMap<Character, Integer> map = new HashMap<>();
-        for(int i =0;i<s.length();i++){
-            char ch = s.charAt(i);
-            map.put(ch, map.getOrDefault(ch,0)+1);
+        HashMap<Character,Integer> map = new HashMap<>();
+
+        for(int i=0;i<n;i++){
+            char ch =s.charAt(i);
+            map.put(ch,map.getOrDefault(ch,0)+1);
         }
 
 
-        for(int i=0;i<t.length();i++){
+        //nnow we remove from map
+
+        for(int i=0;i<m;i++){
             char ch =t.charAt(i);
-            if(!map.containsKey(ch)){
-               return false;
+            if( !map.containsKey(ch)){
+                return false;
             }
             else{
-                if(map.get(ch) > 1){
+                if(map.get(ch) >1){
                     map.put(ch,map.getOrDefault(ch,0)-1);
-                }
-                else{
+
+                }else{
                     map.remove(ch);
                 }
             }
