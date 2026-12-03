@@ -11,7 +11,7 @@ class Solution {
             System.out.print(curr);
 
             for(int j=0;j<n;j++){
-                if(graph[curr][j] ==1 && vis[j] == false){
+                if(graph[curr][j] ==1 && vis[j] == false){//connected and unvisited
                     q.add(j);
                     vis[j] = true;
                 }
