@@ -1,7 +1,14 @@
 class Solution {
     // bfs on each and in the end check is vis is someone false if so then we cant open all rooms
 
-
+    public void dfs(List<List<Integer>> rooms, boolean vis[],int startv){
+        vis[startv] = true;
+        for(int e : rooms.get(startv)){
+            if(!vis[e]){
+                dfs(rooms,vis,e);
+            }
+        }
+    }
     public void bfs(List<List<Integer>> rooms, boolean vis[],int startv){
         int n =rooms.size();
 
@@ -25,7 +32,8 @@ class Solution {
         int n =rooms.size();
         boolean vis[] = new boolean [n];
 
-        bfs(rooms,vis,0);
+        //bfs(rooms,vis,0);
+        dfs(rooms,vis,0);
 
         for(boolean b :vis){
             if(b == false){
