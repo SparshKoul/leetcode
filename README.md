@@ -494,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0128-longest-consecutive-sequence](https://github.com/SparshKoul/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/SparshKoul/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/SparshKoul/leetcode/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/SparshKoul/leetcode/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SparshKoul/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## String Matching
 |  |
@@ -575,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0669-trim-a-binary-search-tree](https://github.com/SparshKoul/leetcode/tree/master/0669-trim-a-binary-search-tree) |
 | [0733-flood-fill](https://github.com/SparshKoul/leetcode/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/SparshKoul/leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/SparshKoul/leetcode/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/SparshKoul/leetcode/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/SparshKoul/leetcode/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/SparshKoul/leetcode/tree/master/0938-range-sum-of-bst) |
@@ -644,6 +646,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0637-average-of-levels-in-binary-tree](https://github.com/SparshKoul/leetcode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/SparshKoul/leetcode/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/SparshKoul/leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/SparshKoul/leetcode/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/SparshKoul/leetcode/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/SparshKoul/leetcode/tree/master/0965-univalued-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/SparshKoul/leetcode/tree/master/0993-cousins-in-binary-tree) |
@@ -698,6 +701,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/SparshKoul/leetcode/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/SparshKoul/leetcode/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/SparshKoul/leetcode/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SparshKoul/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Monotonic Stack
@@ -835,4 +839,12 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0583-delete-operation-for-two-strings](https://github.com/SparshKoul/leetcode/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/SparshKoul/leetcode/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/SparshKoul/leetcode/tree/master/1143-longest-common-subsequence) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/SparshKoul/leetcode/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/SparshKoul/leetcode/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
