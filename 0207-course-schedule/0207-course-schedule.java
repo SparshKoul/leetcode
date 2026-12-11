@@ -10,7 +10,7 @@ class Solution {
             adj.add(new ArrayList<>());
 
         int[] indegree = new int[n];
-        int[] visited = new int[n];
+        //int[] visited = new int[n];
 
         for(int i = 0; i < pre.length; i++) {
             int a = pre[i][0], b = pre[i][1];
@@ -39,7 +39,7 @@ class Solution {
 
                 if(indegree[neighbour] == 0) {
                     q.add(neighbour);
-                    visited[neighbour] =1;
+                //    visited[neighbour] =1;
                 }
             }
         }
