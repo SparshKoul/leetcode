@@ -39,6 +39,7 @@ class Solution {
 
                 if(indegree[neighbour] == 0) {
                     q.add(neighbour);
+                    visited[neighbour] =1;
                 }
             }
         }
