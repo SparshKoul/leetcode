@@ -1,49 +1,63 @@
+
 class Solution {
-    //bfs kahans algo 
-    //do kahsn algo for topological sort 
-    //store in ans if list size = n then no issue if not then loop 
+    //- LeetCode 207 canFinish() → cycle means false.
+// GFG isCyclic() → cycle means true.
 
-    //if ans.size() !=n then cycle hai
-    //== hai to sort ho rha hai ie not cycle 
-    public boolean canFinish(int n, int[][] pre) {
+    public boolean canFinish(int numCourses, int[][] prerequisites) {
 
-        List<List<Integer>> adj = new ArrayList<>();
+        List<List<Integer>> graph = new ArrayList<>();
 
-        for(int i = 0; i < n; i++){
-            adj.add(new ArrayList<>());
+        for (int i = 0; i < numCourses; i++) {
+            graph.add(new ArrayList<>());
         }
 
-        int[] indegree = new int[n];
-        
-        for(int i = 0; i < pre.length; i++) {
-            int a = pre[i][0], b = pre[i][1];
-           // a <-b
+        // Build directed graph
+        for (int i = 0; i < prerequisites.length; i++) {
 
-            adj.get(b).add(a);
-            indegree[a]++;
+            int a = prerequisites[i][0];
+
+            int b = prerequisites[i][1];
+
+            graph.get(b).add(a);
         }
 
+        boolean vis[] = new boolean[numCourses];
+        boolean pathVis[] = new boolean[numCourses];
 
-        Queue<Integer> q = new LinkedList<>();
-        for(int i=0;i<n;i++){
-            if(indegree[i]==0){
-                q.add(i);
-            }
-        }
-        ArrayList<Integer> ans = new ArrayList<>();
+        for (int i = 0; i < numCourses; i++) {
 
-        while(!q.isEmpty()){
-            int node =q.remove();
-            ans.add(node);
-            for(int neighbour:adj.get(node)){
-                indegree[neighbour]--;
+            if (!vis[i]) {
 
-                if(indegree[neighbour]==0){
-                    q.add(neighbour);
+                if (dfs(i, graph, vis, pathVis)) {
+                    return false;
                 }
             }
         }
-        return ans.size()==n;
-       
+
+        return true;
+    }
+
+    public boolean dfs(int curr, List<List<Integer>> graph,
+            boolean vis[], boolean pathVis[]) {
+
+        vis[curr] = true;
+        pathVis[curr] = true;
+
+        for (int neighbour : graph.get(curr)) {
+
+            if (!vis[neighbour]) {
+
+                if (dfs(neighbour, graph, vis, pathVis)) {
+                    return true;
+                }
+
+            } else if (pathVis[neighbour]) {// if vis and path also true = cycle 
+                return true;
+            }
+        }
+        //if no issue then backtrack with path marked as false as we go bacl 
+        pathVis[curr] = false;
+
+        return false;
     }
 }
