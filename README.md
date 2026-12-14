@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1470-shuffle-the-array](https://github.com/SparshKoul/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/SparshKoul/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/SparshKoul/leetcode/tree/master/1512-number-of-good-pairs) |
+| [1514-path-with-maximum-probability](https://github.com/SparshKoul/leetcode/tree/master/1514-path-with-maximum-probability) |
 | [1534-count-good-triplets](https://github.com/SparshKoul/leetcode/tree/master/1534-count-good-triplets) |
 | [1550-three-consecutive-odds](https://github.com/SparshKoul/leetcode/tree/master/1550-three-consecutive-odds) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/SparshKoul/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -715,6 +716,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0785-is-graph-bipartite](https://github.com/SparshKoul/leetcode/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/SparshKoul/leetcode/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/SparshKoul/leetcode/tree/master/0841-keys-and-rooms) |
+| [1514-path-with-maximum-probability](https://github.com/SparshKoul/leetcode/tree/master/1514-path-with-maximum-probability) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SparshKoul/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Monotonic Stack
 |  |
@@ -790,6 +792,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0451-sort-characters-by-frequency](https://github.com/SparshKoul/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/SparshKoul/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0743-network-delay-time](https://github.com/SparshKoul/leetcode/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/SparshKoul/leetcode/tree/master/1514-path-with-maximum-probability) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -882,8 +885,10 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/SparshKoul/leetcode/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/SparshKoul/leetcode/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/SparshKoul/leetcode/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/SparshKoul/leetcode/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
