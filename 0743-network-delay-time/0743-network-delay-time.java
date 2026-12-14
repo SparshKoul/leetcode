@@ -25,7 +25,8 @@ class Solution {
 
         int dist[] = new int[n + 1];
         Arrays.fill(dist, Integer.MAX_VALUE);
-        Queue<int[]> q = new LinkedList<>();
+        //Queue<int[]> q = new LinkedList<>();
+        PriorityQueue<int []> q =new PriorityQueue<>((a, b) -> a[1] - b[1]);
 
         dist[src] = 0;
         q.add(new int[] { src, 0 });
