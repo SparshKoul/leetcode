@@ -14,22 +14,22 @@
  * }
  */
 class Solution {
-    public void inorder(TreeNode root,ArrayList<Integer> arr){
-        if(root==null){
+
+    public void helper(TreeNode root, ArrayList<Integer> list) {
+        if(root ==null){
             return ;
-
         }
-        inorder(root.left,arr);
-        arr.add(root.val);
-        inorder(root.right,arr);
+       
+        helper(root.left,list);
+         list.add(root.val);
+        helper(root.right,list);
+     }
 
-    }
     public List<Integer> inorderTraversal(TreeNode root) {
-        ArrayList<Integer> arr= new ArrayList<>();
-        inorder(root,arr);
-     
 
-        return arr;
-        
+        ArrayList<Integer> list = new ArrayList<>();
+        helper(root, list);
+        return list;
+
     }
 }
