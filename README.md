@@ -891,4 +891,8 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [0743-network-delay-time](https://github.com/SparshKoul/leetcode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/SparshKoul/leetcode/tree/master/1514-path-with-maximum-probability) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/SparshKoul/leetcode/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
