@@ -24,7 +24,11 @@ class Solution {
             return ;
         }
 
-        //if normal node
+       
+       // If the current node is not a leaf:
+       //Add its value to the path
+       //Add "->"
+       //Recur explore the left and right children.
         helper(root.left,list,s+root.val+"->");
         helper(root.right,list,s+root.val+"->");
 
