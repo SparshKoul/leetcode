@@ -13,34 +13,27 @@
  *     }
  * }
  */
-
 class Solution {
-
-    public void paths(TreeNode root, String path, List<String> ans) {
-
-        if (root == null) {
-            return;
+    public void helper(TreeNode root, ArrayList<String> list ,String s){
+        if(root ==null  ) { 
+            return ;
+        }
+        if(root.left==null && root.right==null){////path dundh liya hai sahi jagaj p
+            s+=root.val;  // last val in ex 1 ut s 5
+            list.add(s);
+            return ;
         }
 
-        // leaf node
-        if (root.left == null && root.right == null) {
+        //if normal node
+        helper(root.left,list,s+root.val+"->");
+        helper(root.right,list,s+root.val+"->");
 
-            ans.add(path + root.val);
-
-            return;
-        }
-
-        paths(root.left, path + root.val + "->", ans);
-
-        paths(root.right, path + root.val + "->", ans);
     }
-
     public List<String> binaryTreePaths(TreeNode root) {
-
-        List<String> ans = new ArrayList<>();
-
-        paths(root, "", ans);
-
-        return ans;
+        ArrayList<String> list = new ArrayList<>();
+        
+        helper(root,list,"");
+        return list;
+        
     }
 }
