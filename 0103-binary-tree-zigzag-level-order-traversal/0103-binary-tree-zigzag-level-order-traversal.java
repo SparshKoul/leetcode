@@ -25,9 +25,10 @@ class Solution {
 
         printlevel(root.left, level - 1, arr);
         printlevel(root.right, level - 1, arr);
+
     }
 
-    public void printlevelreverse(TreeNode root, int level, ArrayList<Integer> arr) {
+    public void printrightleft(TreeNode root, int level, ArrayList<Integer> arr) {
         if (root == null)
             return;
         if (level == 1) {
@@ -35,35 +36,32 @@ class Solution {
             return;
         }
 
-        printlevelreverse(root.right, level - 1, arr);
-        printlevelreverse(root.left, level - 1, arr);
+       printrightleft(root.right, level - 1, arr);
+       printrightleft(root.left, level - 1, arr);
     }
 
-    //height : no of levels.
-    public int height(TreeNode root) {
-        if (root == null) {
+    public int height(TreeNode root){
+        if(root==null){
             return 0;
         }
+        int left=height(root.left);
+        int right =height(root.right);
 
-        int leftHeight = height(root.left);
-        int rightHeight = height(root.right);
-        return Math.max(leftHeight, rightHeight) + 1;
+        return Math.max(left,right) +1;
     }
 
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
         int level = height(root);
         List<List<Integer>> ans = new ArrayList<>();
-        for (int i = 1; i <= level; i++) {
+        for(int i=1;i<=level;i++){
             ArrayList<Integer> arr = new ArrayList<>();
             if (i % 2 == 1) {
                 printlevel(root, i, arr);
-
-            } else {
-                printlevelreverse(root, i, arr);
+            }else {
+                printrightleft(root, i, arr);
             }
             ans.add(arr);
         }
         return ans;
     }
-
 }
