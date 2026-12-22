@@ -27,8 +27,10 @@ class Solution {
 
         int leftsize = index - inlow;
 
+
         root.left = helper(preorder, prelow + 1, prelow + leftsize, inorder, inlow, index - 1);
         root.right = helper(preorder, prelow + leftsize + 1, prehigh, inorder, index + 1, inhigh);
+        //copy for undernstanigng these 
 
         return root;
 
